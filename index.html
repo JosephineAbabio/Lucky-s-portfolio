@@ -1,141 +1,396 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Josephine Ababio Nyankom | Portfolio</title>
-    <meta
-      name="description"
-      content="Portfolio website for Josephine Ababio Nyankom, a software developer and data analyst."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="hero">
-      <nav class="nav container">
-        <a href="#home" class="logo">Josephine</a>
-        <div class="nav-links">
-          <a href="#about">About</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </div>
-      </nav>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Developer Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-black via-blue-950 to-white text-slate-900 font-sans">
 
-      <div class="container hero-grid" id="home">
-        <div class="hero-copy">
-          <p class="eyebrow">Software Developer • Data Analyst</p>
-          <h1>I build data-driven solutions that create real impact.</h1>
-          <p class="hero-text">
-            I’m Josephine Ababio Nyankom, a software developer and data analyst focused on
-            building practical tools, insightful analytics, and predictive solutions.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">View Projects</a>
-            <a class="btn btn-secondary" href="#contact">Get In Touch</a>
-          </div>
-          <div class="contact-details">
-            <p><strong>Phone:</strong> 0550100428</p>
-            <p><strong>Email:</strong> josephineababio1@gmail.com</p>
-          </div>
-        </div>
+  <!-- Header -->
+<header class="sticky top-0 z-50 flex items-center justify-between px-12 h-[70px] bg-blue-950/70 backdrop-blur-xl border-b border-blue-400/10 shadow-[0_4px_40px_rgba(0,0,0,0.4)] relative">
 
-        <div class="hero-card">
-          <div class="avatar">JA</div>
-          <h3>Open to impactful opportunities</h3>
-          <p>
-            I help teams turn complex data into clear insights and build software
-            that supports smarter decision-making.
-          </p>
-        </div>
+  <!-- Logo -->
+  <a href="#" class="flex items-center gap-2 font-syne text-xl font-extrabold text-white tracking-tight">
+    <span class="w-2 h-2 rounded-full bg-blue-500 shadow-[0_0_10px_#3b82f6,0_0_20px_rgba(59,130,246,0.5)] animate-pulse"></span>
+    MyPortfolio
+  </a>
+
+  <!-- Nav Links -->
+  <nav class="flex items-center gap-1">
+    <a href="#" class="text-sm text-blue-200/80 font-medium px-4 py-2 rounded-lg hover:text-white hover:bg-blue-500/10 transition-all duration-200">Home</a>
+    <a href="#about" class="text-sm text-blue-200/60 px-4 py-2 rounded-lg hover:text-white hover:bg-blue-500/10 transition-all duration-200">About</a>
+    <a href="#skills" class="text-sm text-blue-200/60 px-4 py-2 rounded-lg hover:text-white hover:bg-blue-500/10 transition-all duration-200">Skills</a>
+    <a href="#contact" class="ml-3 text-sm font-medium text-blue-300 px-4 py-2 rounded-lg bg-blue-500/15 border border-blue-500/30 hover:bg-blue-500/25 hover:border-blue-400/60 hover:text-blue-100 transition-all duration-200">Contact</a>
+  </nav>
+
+</header>
+
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex flex-col md:flex-row items-center justify-center px-8 md:px-24 gap-16 overflow-hidden bg-[#060b18]">
+
+  <!-- Left: Image -->
+  <div class="md:w-2/5 flex justify-center">
+    <div class="relative">
+
+      <!-- Sharp corner accents -->
+      <div class="absolute -top-2 -left-2 w-8 h-8 border-t-2 border-l-2 border-blue-400/60 rounded-tl-lg"></div>
+      <div class="absolute -top-2 -right-2 w-8 h-8 border-t-2 border-r-2 border-blue-400/60 rounded-tr-lg"></div>
+      <div class="absolute -bottom-2 -left-2 w-8 h-8 border-b-2 border-l-2 border-blue-400/60 rounded-bl-lg"></div>
+      <div class="absolute -bottom-2 -right-2 w-8 h-8 border-b-2 border-r-2 border-blue-400/60 rounded-br-lg"></div>
+
+      <!-- Image: clean, sharp, no blur -->
+      <div class="w-72 md:w-80 h-80 md:h-96 rounded-2xl overflow-hidden border border-blue-400/25 shadow-[0_20px_60px_rgba(0,0,0,0.6)]">
+        <img src="Finner (1).jpeg" alt="josephine" class="w-full h-full object-cover object-top" />
       </div>
-    </header>
 
-    <main>
-      <section id="about" class="section container">
-        <div class="section-heading">
-          <p class="eyebrow">About Me</p>
-          <h2>Combining software development with data insight.</h2>
-        </div>
-        <div class="about-grid">
-          <p>
-            I’m a software developer and data analyst who enjoys building digital
-            products and analyzing data to uncover meaningful patterns and trends.
-          </p>
-          <p>
-            My work blends technical problem-solving with data-driven thinking to
-            support better planning, forecasting, and decision-making.
-          </p>
-        </div>
-      </section>
-
-      <section id="projects" class="section section-alt">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow">Featured Projects</p>
-            <h2>Projects that solve real-world problems.</h2>
-          </div>
-
-          <div class="projects-grid">
-            <article class="card">
-              <h3>StepsBuild Projects Management</h3>
-              <p>
-                A project management solution designed to help teams organize work,
-                track progress, and improve execution.
-              </p>
-              <a href="#contact">Ask about this project</a>
-            </article>
-
-            <article class="card">
-              <h3>Student Performance Analysis</h3>
-              <p>
-                A data-focused project that analyzes student performance trends and
-                highlights areas for improvement.
-              </p>
-              <a href="#contact">Ask about this project</a>
-            </article>
-
-            <article class="card">
-              <h3>Predictive Modeling</h3>
-              <p>
-                A predictive analytics project that uses historical data to model
-                outcomes and support smarter decisions.
-              </p>
-              <a href="#contact">Ask about this project</a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section container">
-        <div class="section-heading">
-          <p class="eyebrow">Contact</p>
-          <h2>Let’s build something great together.</h2>
-        </div>
-        <div class="contact-box">
-          <p>
-            Reach out if you want to discuss software development, data analysis,
-            predictive modeling, or a project idea you want to bring to life.
-          </p>
-          <a class="btn btn-primary" href="mailto:josephineababio1@gmail.com">Email Me</a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <div class="container footer-content">
-        <p>© 2026 Josephine Ababio Nyankom. All rights reserved.</p>
-        <div class="footer-links">
-          <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="https://x.com" target="_blank" rel="noreferrer">X</a>
-        </div>
+      <!-- Status badge -->
+      <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap flex items-center gap-2 bg-[#0d1a35] border border-blue-400/25 text-blue-300 text-xs font-medium px-4 py-2 rounded-full shadow-lg">
+        <span class="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"></span>
+        Available for opportunities
       </div>
-    </footer>
-  </body>
+    </div>
+  </div>
+
+  <!-- Right: Text -->
+  <div class="md:w-1/2 text-center md:text-left space-y-5 mt-8 md:mt-0">
+
+    <span class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-blue-400/80 border border-blue-400/20 bg-blue-500/10 px-3 py-1.5 rounded-full">
+      <span class="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse"></span>
+      Student Developer
+    </span>
+
+    <h2 class="text-4xl md:text-5xl font-extrabold text-white leading-tight tracking-tight">
+      Hi, I'm <span class="text-blue-400">Josephine</span>
+    </h2>
+
+    <p class="max-w-lg text-slate-400 leading-relaxed text-[0.95rem]">
+      A passionate <span class="text-blue-300 font-medium">Frontend developer</span> with experience building scalable apps using
+      <span class="text-white/80 font-medium">Java Spring Boot</span>, <span class="text-white/80 font-medium">MySQL</span>, and
+      <span class="text-white/80 font-medium">PostgreSQL</span> — with solid frontend skills in HTML5, CSS, and JavaScript.
+    </p>
+
+    <!-- Tech pills -->
+    <div class="flex flex-wrap gap-2 justify-center md:justify-start">
+      <span class="text-xs text-blue-300/80 bg-blue-500/10 border border-blue-500/20 px-3 py-1 rounded-full">Java Spring Boot</span>
+      <span class="text-xs text-violet-300/80 bg-violet-500/10 border border-violet-500/20 px-3 py-1 rounded-full">MySQL</span>
+      <span class="text-xs text-cyan-300/80 bg-cyan-500/10 border border-cyan-500/20 px-3 py-1 rounded-full">PostgreSQL</span>
+      <span class="text-xs text-slate-300/80 bg-white/5 border border-white/10 px-3 py-1 rounded-full">HTML5 / CSS</span>
+      <span class="text-xs text-yellow-300/80 bg-yellow-500/10 border border-yellow-500/20 px-3 py-1 rounded-full">JavaScript</span>
+    </div>
+
+    <!-- CTAs -->
+    <div class="flex gap-3 justify-center md:justify-start pt-1">
+      <a href="#contact" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold shadow-lg shadow-blue-600/20 transition-all duration-200 hover:-translate-y-0.5">
+        Get in Touch →
+      </a>
+      <a href="#skills" class="px-6 py-3 rounded-xl border border-white/10 text-slate-300 text-sm font-medium hover:bg-white/5 hover:text-white transition-all duration-200 hover:-translate-y-0.5">
+        View My Skills
+      </a>
+    </div>
+
+  </div>
+</section>
+
+  <!-- About -->
+  <section id="about" class="relative py-24 px-6 md:px-12 bg-fixed bg-center bg-cover" style="background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');">
+    <div class="absolute inset-0 bg-black/70"></div>
+
+    <div class="relative z-10 max-w-3xl mx-auto text-center text-white">
+      <h2 class="text-3xl md:text-4xl text-blue-400 font-semibold mb-8">About Me</h2>
+      <p class="text-slate-200 leading-relaxed mb-6">
+        I am a student developer focused on creating efficient backend systems and clean, modern frontend designs. I enjoy solving problems, building full-stack applications, and continuously improving my skills in both backend and frontend technologies.
+      </p>
+      <p class="text-slate-300 leading-relaxed">
+        My backend expertise includes Java Spring Boot with databases like MySQL and PostgreSQL, while on the frontend I craft responsive interfaces using HTML5, Tailwind CSS, and JavaScript.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+<section id="skills" class="px-6 md:px-12 py-16">
+  <h2 class="text-center text-3xl font-semibold mb-2 text-gray-100">My Skills</h2>
+  <p class="text-center text-gray-400 text-sm mb-10">Technologies I work with</p>
+
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+
+    <!-- Java -->
+    <div class="bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-xl p-5 flex flex-col items-center gap-3 hover:-translate-y-1 hover:border-gray-300 transition-all duration-200">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" class="w-11 h-11 object-contain" />
+      <span class="text-sm font-medium text-gray-800 dark:text-gray-100">Java</span>
+      <span class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md px-2 py-0.5">Spring Boot</span>
+    </div>
+
+    <!-- MySQL -->
+    <div class="bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-xl p-5 flex flex-col items-center gap-3 hover:-translate-y-1 hover:border-gray-300 transition-all duration-200">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" class="w-11 h-11 object-contain" />
+      <span class="text-sm font-medium text-gray-800 dark:text-gray-100">MySQL</span>
+      <span class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md px-2 py-0.5">Database</span>
+    </div>
+
+    <!-- PostgreSQL -->
+    <div class="bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-xl p-5 flex flex-col items-center gap-3 hover:-translate-y-1 hover:border-gray-300 transition-all duration-200">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" class="w-11 h-11 object-contain" />
+      <span class="text-sm font-medium text-gray-800 dark:text-gray-100">PostgreSQL</span>
+      <span class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md px-2 py-0.5">Database</span>
+    </div>
+
+    <!-- HTML5 -->
+    <div class="bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-xl p-5 flex flex-col items-center gap-3 hover:-translate-y-1 hover:border-gray-300 transition-all duration-200">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="w-11 h-11 object-contain" />
+      <span class="text-sm font-medium text-gray-800 dark:text-gray-100">HTML5</span>
+      <span class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md px-2 py-0.5">Markup</span>
+    </div>
+
+    <!-- CSS3 -->
+    <div class="bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-xl p-5 flex flex-col items-center gap-3 hover:-translate-y-1 hover:border-gray-300 transition-all duration-200">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" class="w-11 h-11 object-contain" />
+      <span class="text-sm font-medium text-gray-800 dark:text-gray-100">CSS3</span>
+      <span class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md px-2 py-0.5">Styling</span>
+    </div>
+
+    <!-- JavaScript -->
+    <div class="bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-xl p-5 flex flex-col items-center gap-3 hover:-translate-y-1 hover:border-gray-300 transition-all duration-200">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="w-11 h-11 object-contain" />
+      <span class="text-sm font-medium text-gray-800 dark:text-gray-100">JavaScript</span>
+      <span class="text-xs bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md px-2 py-0.5">Basic</span>
+    </div>
+
+  </div>
+</section>
+
+  <!-- Projects -->
+<section id="projects" class="px-6 md:px-12 py-16">
+  <h2 class="text-center text-3xl font-semibold mb-2">Projects</h2>
+  <p class="text-center text-gray-400 text-sm mb-10">A selection of things I've built</p>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+    <!-- Student Management System -->
+    <div class="bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-xl p-5 flex flex-col gap-3 hover:-translate-y-1 hover:border-gray-300 dark:hover:border-gray-500 transition-all duration-200">
+      <div class="w-10 h-10 rounded-lg bg-gray-100 dark:bg-gray-700 flex items-center justify-center text-gray-500">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a4 4 0 00-4-4h-1M9 20H4v-2a4 4 0 014-4h1m4-4a4 4 0 100-8 4 4 0 000 8z"/></svg>
+      </div>
+      <h3 class="text-sm font-semibold text-gray-800 dark:text-gray-100">Student Management System</h3>
+      <p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed flex-1">A backend system for managing student records, enrollment, and academic data.</p>
+      <div class="flex flex-wrap gap-1.5">
+        <span class="text-xs font-medium px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md border border-gray-200 dark:border-gray-600">Java</span>
+        <span class="text-xs font-medium px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md border border-gray-200 dark:border-gray-600">Spring Boot</span>
+        <span class="text-xs font-medium px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md border border-gray-200 dark:border-gray-600">MySQL</span>
+      </div>
+      <div class="flex items-center justify-between border-t border-gray-100 dark:border-gray-700 pt-3 mt-auto">
+        <a href="#" class="text-xs text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 flex items-center gap-1 transition">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.37.6.1.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.48 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02 0 2.04.13 3 .4 2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          View code
+        </a>
+        <a href="#" class="text-xs text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 flex items-center gap-1 transition">
+          Live demo
+          <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Scholarship Portal -->
+    <div class="bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-xl p-5 flex flex-col gap-3 hover:-translate-y-1 hover:border-gray-300 dark:hover:border-gray-500 transition-all duration-200">
+      <div class="w-10 h-10 rounded-lg bg-gray-100 dark:bg-gray-700 flex items-center justify-center text-gray-500">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 14l9-5-9-5-9 5 9 5zm0 0v6m-4-3.5l4 3.5 4-3.5"/></svg>
+      </div>
+      <h3 class="text-sm font-semibold text-gray-800 dark:text-gray-100">Scholarship Portal</h3>
+      <p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed flex-1">Full-stack platform for students to apply and track scholarship applications.</p>
+      <div class="flex flex-wrap gap-1.5">
+        <span class="text-xs font-medium px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md border border-gray-200 dark:border-gray-600">Spring Boot</span>
+        <span class="text-xs font-medium px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md border border-gray-200 dark:border-gray-600">PostgreSQL</span>
+      </div>
+      <div class="flex items-center justify-between border-t border-gray-100 dark:border-gray-700 pt-3 mt-auto">
+        <a href="#" class="text-xs text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 flex items-center gap-1 transition">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.37.6.1.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.48 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02 0 2.04.13 3 .4 2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          View code
+        </a>
+        <a href="#" class="text-xs text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 flex items-center gap-1 transition">
+          Live demo
+          <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Portfolio Website -->
+    <div class="bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-xl p-5 flex flex-col gap-3 hover:-translate-y-1 hover:border-gray-300 dark:hover:border-gray-500 transition-all duration-200">
+      <div class="w-10 h-10 rounded-lg bg-gray-100 dark:bg-gray-700 flex items-center justify-center text-gray-500">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+      </div>
+      <h3 class="text-sm font-semibold text-gray-800 dark:text-gray-100">Portfolio Website</h3>
+      <p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed flex-1">A responsive personal portfolio showcasing projects, skills, and contact info.</p>
+      <div class="flex flex-wrap gap-1.5">
+        <span class="text-xs font-medium px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md border border-gray-200 dark:border-gray-600">HTML</span>
+        <span class="text-xs font-medium px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md border border-gray-200 dark:border-gray-600">Tailwind</span>
+        <span class="text-xs font-medium px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-md border border-gray-200 dark:border-gray-600">JS</span>
+      </div>
+      <div class="flex items-center justify-between border-t border-gray-100 dark:border-gray-700 pt-3 mt-auto">
+        <a href="#" class="text-xs text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 flex items-center gap-1 transition">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.37.6.1.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.48 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02 0 2.04.13 3 .4 2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          View code
+        </a>
+        <a href="#" class="text-xs text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 flex items-center gap-1 transition">
+          Live demo
+          <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <section class="relative py-20 px-6 md:px-12 min-h-screen flex items-center justify-center bg-cover bg-center bg-fixed" style="background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1600&q=80');">
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+  <!-- Content -->
+  <div class="relative z-10 w-full max-w-md">
+    <div class="bg-slate-800/80 backdrop-blur-xl border border-slate-700 rounded-2xl p-8 md:p-12 shadow-2xl">
+      <!-- Header -->
+      <div class="mb-8 text-center">
+        <h1 class="text-3xl md:text-4xl font-bold text-white mb-3">Get in Touch</h1>
+        <p class="text-slate-400 text-sm leading-relaxed">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+      </div>
+
+      <!-- Status Message -->
+      <div id="statusMessage" class="hidden mb-6 p-4 rounded-lg text-sm font-medium transition-all duration-300"></div>
+
+      <!-- Contact Form -->
+      <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="space-y-5">
+
+        <!-- Web3Forms Access Key -->
+        <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+
+        <!-- Redirect after submission (optional) -->
+        <input type="hidden" name="redirect" value="false" />
+
+        <!-- Custom subject in your inbox -->
+        <input type="hidden" name="subject" value="New message from your portfolio contact form" />
+
+        <!-- Full Name -->
+        <div class="group">
+          <label for="name" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Full Name</label>
+          <input 
+            type="text" 
+            id="name" 
+            name="name" 
+            placeholder="John Doe"
+            required
+            class="w-full px-4 py-3 bg-slate-700/50 border border-slate-600 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 focus:bg-slate-700 transition duration-300"
+          />
+        </div>
+
+        <!-- Email -->
+        <div class="group">
+          <label for="email" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Email Address</label>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            placeholder="john@example.com"
+            required
+            class="w-full px-4 py-3 bg-slate-700/50 border border-slate-600 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 focus:bg-slate-700 transition duration-300"
+          />
+        </div>
+
+        <!-- Subject (visible field — overrides hidden subject only if you remove the hidden one) -->
+        <div class="group">
+          <label for="subject_visible" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Subject</label>
+          <input 
+            type="text" 
+            id="subject_visible" 
+            name="subject"
+            placeholder="What is this about?"
+            required
+            class="w-full px-4 py-3 bg-slate-700/50 border border-slate-600 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 focus:bg-slate-700 transition duration-300"
+          />
+        </div>
+
+        <!-- Message -->
+        <div class="group">
+          <label for="message" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Message</label>
+          <textarea 
+            id="message" 
+            name="message" 
+            rows="5"
+            placeholder="Tell us more..."
+            required
+            class="w-full px-4 py-3 bg-slate-700/50 border border-slate-600 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 focus:bg-slate-700 transition duration-300 resize-none"
+          ></textarea>
+        </div>
+
+        <!-- Honeypot spam protection -->
+        <input type="checkbox" name="botcheck" style="display:none" />
+
+        <!-- Buttons -->
+        <div class="flex gap-3 pt-2">
+          <button 
+            type="submit" 
+            id="submitBtn"
+            class="flex-1 py-3 px-6 bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-semibold rounded-lg transition duration-300 transform hover:scale-105 active:scale-95 shadow-lg shadow-blue-500/30"
+          >
+            Send Message
+          </button>
+          <button 
+            type="reset" 
+            class="flex-1 py-3 px-6 bg-slate-700 hover:bg-slate-600 text-slate-200 font-semibold rounded-lg border border-slate-600 transition duration-300"
+          >
+            Clear
+          </button>
+        </div>
+      </form>
+
+      <!-- Footer -->
+      <div class="mt-8 pt-6 border-t border-slate-700 text-center">
+        <p class="text-xs text-slate-500">✓ We respect your privacy. Your information is secure and will never be shared.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const form = document.getElementById('contactForm');
+  const status = document.getElementById('statusMessage');
+  const submitBtn = document.getElementById('submitBtn');
+
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    submitBtn.textContent = 'Sending...';
+    submitBtn.disabled = true;
+
+    const data = new FormData(form);
+
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: data
+      });
+      const json = await res.json();
+
+      if (json.success) {
+        status.className = 'mb-6 p-4 rounded-lg text-sm font-medium bg-green-500/20 text-green-400 border border-green-500/30';
+        status.textContent = '✓ Message sent! I\'ll get back to you soon.';
+        form.reset();
+      } else {
+        throw new Error('Submission failed');
+      }
+    } catch {
+      status.className = 'mb-6 p-4 rounded-lg text-sm font-medium bg-red-500/20 text-red-400 border border-red-500/30';
+      status.textContent = '✗ Something went wrong. Please try again.';
+    }
+
+    status.classList.remove('hidden');
+    submitBtn.textContent = 'Send Message';
+    submitBtn.disabled = false;
+
+    setTimeout(() => status.classList.add('hidden'), 5000);
+  });
+</script>
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-center py-6 text-white">
+    <p>© 2026 Student Developer Portfolio</p>
+  </footer>
+
+</body>
 </html>
